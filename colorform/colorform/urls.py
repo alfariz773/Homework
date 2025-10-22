@@ -20,5 +20,5 @@ from colorapp import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', views.colour, name='colour'),
+    path('', views.form_view, name='form_view'),
 ]
